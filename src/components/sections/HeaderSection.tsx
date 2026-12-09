@@ -9,6 +9,7 @@ export default function HeaderSection() {
   const nameParts = personalInfo.name.split(' ');
   const firstName = nameParts[0];
   const lastName = nameParts.slice(1).join(' ');
+  const initials = nameParts.map((part) => part[0]).slice(0, 2).join("");
   
   return (
     <section className="flex items-center justify-center px-8 md:px-16 lg:px-24 pt-24 pb-20 md:pt-28 md:pb-24">
@@ -23,11 +24,21 @@ export default function HeaderSection() {
           </div>
 
           <div className="flex justify-center">
-            <img
-              src={personalInfo.avatar}
-              alt={personalInfo.name}
-              className="w-full max-w-[52rem] h-auto aspect-[52/60] object-cover rounded-t-[160px]"
-            />
+            {personalInfo.avatar ? (
+              <img
+                src={personalInfo.avatar}
+                alt={personalInfo.name}
+                className="w-full max-w-[52rem] h-auto aspect-[52/60] object-cover rounded-t-[160px]"
+              />
+            ) : (
+              <div
+                role="img"
+                aria-label={`${personalInfo.name} monogram`}
+                className="flex w-full max-w-[52rem] aspect-[52/60] items-center justify-center rounded-t-[160px] border border-foreground/10 bg-muted text-[clamp(5rem,15vw,12rem)] font-light tracking-tight text-foreground/70"
+              >
+                {initials}
+              </div>
+            )}
           </div>
 
           <div className="text-center lg:text-left">

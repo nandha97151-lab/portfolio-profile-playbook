@@ -13,7 +13,7 @@ export default function EducationSection() {
                 {edu.degree} {edu.field}, {edu.institution}
               </p>
               <p className="text-small">
-                {edu.startYear} - {edu.endYear}
+                {edu.startYear ? `${edu.startYear} - ${edu.endYear}` : `Completed ${edu.endYear}`}
               </p>
               {edu.details && (
                 <p className="text-body mt-4">{edu.details}</p>
