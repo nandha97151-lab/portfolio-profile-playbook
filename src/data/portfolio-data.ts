@@ -12,6 +12,7 @@ import type {
   Education,
   SocialLink,
 } from "@/types/portfolio";
+import profileImage from "@/assets/nandha-profile.jpeg.asset.json";
 
 // ===== Portfolio Data =====
 
@@ -21,7 +22,7 @@ export const personalInfo: PersonalInfo = {
   location: { city: "Namakkal, Tamil Nadu", country: "India" },
   website: "",
   email: "nandha97151@gmail.com",
-  avatar: "",
+  avatar: profileImage.url,
   bio: "I'm a B.Tech student in Artificial Intelligence and Data Science at KPR College of Engineering & Technology. I build practical systems across machine learning, computer vision, IoT, and full-stack development—from touchless computer-vision tools and bilingual voice assistants to sensor-based safety platforms. I'm seeking internship opportunities in AI/ML and software engineering.",
   skills: "Python, Java, C, SQL, TypeScript, JavaScript, Embedded C++, OpenCV, MediaPipe Hands, Gemini, NLP, Image Captioning, React, Next.js, Spring Boot, JPA/Hibernate, Node.js, Tailwind CSS, ESP32, 2D LiDAR, JSN-SR04T, MQ-4, DS18B20, AWS, Google Cloud Platform, Git, GitHub, VS Code, Linux, Leaflet GIS, Recharts",
 };
